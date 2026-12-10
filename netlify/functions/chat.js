@@ -1,4 +1,4 @@
-const SHEETS_WEBHOOK = 'https://script.google.com/macros/s/AKfycbymzO4AZvt7IbXGe2Sm-grmyF-6ylz1Rgk5Koydam5RauCvRYGP--1FLBQqHCAJSEg/exec';
+const SHEETS_WEBHOOK = 'https://script.google.com/macros/s/AKfycbwkL-xVfHYbqKNhrsEKxUMpRjw_jRTuANDWoXoUa7HuWUIpNVUQ-lIo8N810t3ogVAB/exec';
 
 exports.handler = async (event) => {
   if (event.httpMethod !== "POST") {
